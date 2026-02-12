@@ -1,0 +1,7 @@
+{
+  "name": "12.2 OOKokVisionScript - Trình trích xuất & Hiệu đính AI",
+  "description": "Ứng dụng chuyển đổi hình ảnh sang văn bản mạnh mẽ sử dụng Gemini AI để trích xuất, soát lỗi và tóm tắt tài liệu với độ chính xác học thuật.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
